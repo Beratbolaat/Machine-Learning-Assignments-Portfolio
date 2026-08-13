@@ -1,0 +1,5 @@
+Metrik,Deger
+Model Denklemi,y_hat = 275 + 90x
+MSE,4438.3333
+RMSE,66.6208
+MAE,54.3333

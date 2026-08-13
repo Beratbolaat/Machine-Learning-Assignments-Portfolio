@@ -1,0 +1,17 @@
+{
+    "Logistic Regression": {
+        "model__C": 1.0
+    },
+    "Gradient Boosting": {
+        "model__learning_rate": 0.05,
+        "model__max_depth": 2,
+        "model__n_estimators": 150
+    },
+    "SVC": {
+        "model__C": 1.0
+    },
+    "AdaBoost": {
+        "model__learning_rate": 1.0,
+        "model__n_estimators": 100
+    }
+}
